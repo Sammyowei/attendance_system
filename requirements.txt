@@ -1,0 +1,8 @@
+opencv-python
+pyzbar
+SQLAlchemy>=1.4
+psycopg2-binary
+mysqlclient
+qrcode[pil]
+pytest
+python-dotenv
